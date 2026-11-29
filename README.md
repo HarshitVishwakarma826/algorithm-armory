@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2761-prime-pairs-with-target-sum](https://github.com/Siamheil/algorithm-armory/tree/master/2761-prime-pairs-with-target-sum) |
 | [2906-construct-product-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/2906-construct-product-matrix) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Siamheil/algorithm-armory/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/Siamheil/algorithm-armory/tree/master/3095-shortest-subarray-with-or-at-least-k-i) |
 | [3649-number-of-perfect-pairs](https://github.com/Siamheil/algorithm-armory/tree/master/3649-number-of-perfect-pairs) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Siamheil/algorithm-armory/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0861-score-after-flipping-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0861-score-after-flipping-matrix) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Siamheil/algorithm-armory/tree/master/2206-divide-array-into-equal-pairs) |
+| [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/Siamheil/algorithm-armory/tree/master/3095-shortest-subarray-with-or-at-least-k-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -368,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Siamheil/algorithm-armory/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Siamheil/algorithm-armory/tree/master/0424-longest-repeating-character-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Siamheil/algorithm-armory/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/Siamheil/algorithm-armory/tree/master/3095-shortest-subarray-with-or-at-least-k-i) |
 ## Recursion
 |  |
 | ------- |
