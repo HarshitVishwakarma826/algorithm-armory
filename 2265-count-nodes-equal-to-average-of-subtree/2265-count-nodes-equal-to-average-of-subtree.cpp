@@ -3,11 +3,9 @@ public:
     int findSum(TreeNode* root,int &count){
         if(!root) return 0;
         count++;
-        int lsum=findSum(root->left,count);
-        int rsum=findSum(root->right,count);
-        return lsum+rsum+root->val;
+        return root->val+findSum(root->left,count)+findSum(root->right,count);
     }
-    void solve(TreeNode* root,int& result){
+    void solve(TreeNode* root,int &result){
         if(!root) return;
         int count=0;
         int sum=findSum(root,count);
