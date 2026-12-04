@@ -1,18 +1,18 @@
 class Solution {
 public:
     int numComponents(ListNode* head, vector<int>& nums) {
-        unordered_map<int,int>mpp;
-        for(auto num:nums) mpp[num]++;
+        unordered_set<int>st;
+        for(int num:nums) st.insert(num);
         int ans=0;
         bool flag=false;
-        while(head){
-            if(mpp[head->val]==0 && flag){
+        ListNode* curr=head;
+        while(curr){
+            if(st.find(curr->val)!=st.end()) flag=true;
+            else if(flag==true){
                 ans++;
                 flag=false;
-            }else if(mpp[head->val]==1){
-                flag=true;
             }
-            head=head->next;
+            curr=curr->next;
         }
         if(flag) ans++;
         return ans;
