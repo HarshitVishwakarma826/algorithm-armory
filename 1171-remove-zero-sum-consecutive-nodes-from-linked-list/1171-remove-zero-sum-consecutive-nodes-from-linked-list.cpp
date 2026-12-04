@@ -1,27 +1,25 @@
 class Solution {
 public:
     ListNode* removeZeroSumSublists(ListNode* head) {
-        int prefixSum=0;
-        unordered_map<int,ListNode*>mp;
-        ListNode* dummy = new ListNode(0);
+        ListNode* dummy=new ListNode(0);
         dummy->next=head;
-        mp[0]=dummy;
-        while(head!=NULL){
+        unordered_map<int,ListNode*>mpp;
+        mpp[0]=dummy;
+        int prefixSum=0;
+        while(head!=nullptr){
             prefixSum+=head->val;
-            if (mp.find(prefixSum) != mp.end()) {
-                ListNode* start = mp[prefixSum];
-                ListNode* temp = start->next;
-                int pSum = prefixSum;
-
-                while (temp != head) {
-                    pSum += temp->val;
-                    mp.erase(pSum);
-                    temp = temp->next;
+            if(mpp.find(prefixSum)!=mpp.end()){
+                int psum=prefixSum;
+                ListNode* start=mpp[prefixSum]; 
+                ListNode* temp=start->next;
+                while(temp!=head->next){
+                    psum+=temp->val;
+                    if(temp!=head) mpp.erase(psum);
+                    temp=temp->next;
                 }
-
-                start->next = head->next;
+                start->next=head->next;
             }else{
-                mp[prefixSum]=head;
+                mpp[prefixSum]=head;
             }
             head=head->next;
         }
