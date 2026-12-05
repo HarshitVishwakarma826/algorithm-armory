@@ -3,15 +3,10 @@ public:
     string resultingString(string s) {
         stack<char>st;
         for(char c:s){
-            if(!st.empty()){
-                char t=st.top();
-                int d=abs(t-c);
-                if(d==1 || d==25){
-                    st.pop();
-                    continue;
-                }
+            if(!st.empty() && (abs(st.top()-c)==1 || abs(st.top()-c)==25)){
+                st.pop();
             }
-            st.push(c);
+            else st.push(c);
         }
         string ans="";
         while(!st.empty()){
