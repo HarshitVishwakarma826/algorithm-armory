@@ -1,12 +1,22 @@
 
 class Solution {
 public:
+    // int solve(vector<int>& nums,int start,int end,vector<int>& dp){
+    //     if(start>end) return 0;
+    //     if(dp[start]!=-1) return dp[start];
+    //     int pick=nums[start]+solve(nums,start+2,end,dp);
+    //     int skip=0+solve(nums,start+1,end,dp);
+    //     return dp[start]=max(pick,skip);
+    // }
     int solve(vector<int>& nums,int start,int end,vector<int>& dp){
-        if(start>end) return 0;
-        if(dp[start]!=-1) return dp[start];
-        int pick=nums[start]+solve(nums,start+2,end,dp);
-        int skip=0+solve(nums,start+1,end,dp);
-        return dp[start]=max(pick,skip);
+        dp[start]=nums[start];
+        if(start+1<=end) dp[start+1]=max(nums[start],nums[start+1]);
+        for(int i=start+2;i<=end;i++){
+            int take=nums[i]+dp[i-2];
+            int nottake=dp[i-1];
+            dp[i]=max(take,nottake);
+        }
+        return dp[end];
     }
     int rob(vector<int>& nums) {
         int n=nums.size();
