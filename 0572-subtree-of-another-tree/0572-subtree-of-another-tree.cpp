@@ -1,14 +1,17 @@
 class Solution {
 public:
-    bool isidentical(TreeNode* root,TreeNode* subRoot){
-        if(!root||!subRoot) return root==subRoot;
-        bool leftsame=isidentical(root->left,subRoot->left);
-        bool rightsame=isidentical(root->right,subRoot->right);
-        return leftsame&&rightsame && root->val==subRoot->val;
+    bool isIdentical(TreeNode* root, TreeNode* subRoot){
+        if(!root && !subRoot) return true;
+        if(!root || !subRoot) return false;
+        if(root->val!=subRoot->val) return false;
+        return isIdentical(root->left,subRoot->left) && isIdentical(root->right,subRoot->right); 
     }
     bool isSubtree(TreeNode* root, TreeNode* subRoot) {
-        if(!root || !subRoot) return root==subRoot;
-        if(root->val==subRoot->val && isidentical(root,subRoot)) return true;
-        return isSubtree(root->left,subRoot)||isSubtree(root->right,subRoot);
+        if(!subRoot) return true;
+        if(!root) return false;
+        if(root->val == subRoot->val){
+            if(isIdentical(root,subRoot)) return true;
+        }
+        return isSubtree(root->left,subRoot) || isSubtree(root->right,subRoot);
     }
 };
