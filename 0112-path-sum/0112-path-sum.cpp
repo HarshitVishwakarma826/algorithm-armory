@@ -1,11 +1,13 @@
 class Solution {
 public:
-    bool solve(TreeNode* root, int targetSum){
+    bool solve(TreeNode* root, int targetSum,int currSum){
         if(!root) return false;
-        if(!root->left && !root->right) return targetSum==root->val;
-        return solve(root->left,targetSum-root->val)||solve(root->right,targetSum-root->val);
+        currSum+=root->val;
+        if(!root->left && !root->right) return currSum==targetSum;
+        return solve(root->left,targetSum,currSum) || solve(root->right,targetSum,currSum);
     }
     bool hasPathSum(TreeNode* root, int targetSum) {
-        return solve(root,targetSum);
+        int currSum=0;
+        return solve(root,targetSum,currSum);
     }
 };
