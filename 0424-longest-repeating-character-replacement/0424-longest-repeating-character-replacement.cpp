@@ -2,17 +2,20 @@ class Solution {
 public:
     int characterReplacement(string s, int k) {
         int n=s.size();
-        int l=0,maxlength=0,maxfreq=0;
+        int l=0,r=0;
         vector<int>freq(26,0);
-        for(int r=0;r<n;r++){
+        int ans=0;
+        int maxFreq=0;
+        while(r<n){
             freq[s[r]-'A']++;
-            maxfreq=max(maxfreq,freq[s[r]-'A']);
-            while((r-l+1)-maxfreq>k){
+            maxFreq=max(maxFreq,freq[s[r]-'A']);
+            while((r-l+1)-maxFreq>k){
                 freq[s[l]-'A']--;
                 l++;
             }
-            maxlength=max(maxlength,r-l+1);
+            ans=max(ans,r-l+1);
+            r++;
         }
-        return maxlength;
+        return ans;
     }
 };
