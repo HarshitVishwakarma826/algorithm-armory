@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/Siamheil/algorithm-armory/tree/master/0031-next-permutation) |
 | [0054-spiral-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/Siamheil/algorithm-armory/tree/master/0055-jump-game) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Siamheil/algorithm-armory/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0209-minimum-size-subarray-sum](https://github.com/Siamheil/algorithm-armory/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0213-house-robber-ii) |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Siamheil/algorithm-armory/tree/master/0055-jump-game) |
 | [0316-remove-duplicate-letters](https://github.com/Siamheil/algorithm-armory/tree/master/0316-remove-duplicate-letters) |
 | [0334-increasing-triplet-subsequence](https://github.com/Siamheil/algorithm-armory/tree/master/0334-increasing-triplet-subsequence) |
 | [0402-remove-k-digits](https://github.com/Siamheil/algorithm-armory/tree/master/0402-remove-k-digits) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Siamheil/algorithm-armory/tree/master/0055-jump-game) |
 | [0095-unique-binary-search-trees-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0095-unique-binary-search-trees-ii) |
 | [0213-house-robber-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Siamheil/algorithm-armory/tree/master/0300-longest-increasing-subsequence) |
