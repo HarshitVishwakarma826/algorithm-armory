@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Siamheil/algorithm-armory/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Siamheil/algorithm-armory/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2761-prime-pairs-with-target-sum](https://github.com/Siamheil/algorithm-armory/tree/master/2761-prime-pairs-with-target-sum) |
+| [2788-split-strings-by-separator](https://github.com/Siamheil/algorithm-armory/tree/master/2788-split-strings-by-separator) |
 | [2906-construct-product-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/2906-construct-product-matrix) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Siamheil/algorithm-armory/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/Siamheil/algorithm-armory/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Siamheil/algorithm-armory/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Siamheil/algorithm-armory/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/Siamheil/algorithm-armory/tree/master/2531-make-number-of-distinct-characters-equal) |
+| [2788-split-strings-by-separator](https://github.com/Siamheil/algorithm-armory/tree/master/2788-split-strings-by-separator) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Siamheil/algorithm-armory/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Siamheil/algorithm-armory/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Siamheil/algorithm-armory/tree/master/3983-subsequence-after-one-replacement) |
