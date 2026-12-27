@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0337-house-robber-iii](https://github.com/Siamheil/algorithm-armory/tree/master/0337-house-robber-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/Siamheil/algorithm-armory/tree/master/0450-delete-node-in-a-bst) |
 | [0572-subtree-of-another-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0572-subtree-of-another-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0606-construct-string-from-binary-tree) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0337-house-robber-iii](https://github.com/Siamheil/algorithm-armory/tree/master/0337-house-robber-iii) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Siamheil/algorithm-armory/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0572-subtree-of-another-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0572-subtree-of-another-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0606-construct-string-from-binary-tree) |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0337-house-robber-iii](https://github.com/Siamheil/algorithm-armory/tree/master/0337-house-robber-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/Siamheil/algorithm-armory/tree/master/0450-delete-node-in-a-bst) |
 | [0572-subtree-of-another-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0572-subtree-of-another-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0606-construct-string-from-binary-tree) |
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0095-unique-binary-search-trees-ii) |
 | [0213-house-robber-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Siamheil/algorithm-armory/tree/master/0300-longest-increasing-subsequence) |
+| [0337-house-robber-iii](https://github.com/Siamheil/algorithm-armory/tree/master/0337-house-robber-iii) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Siamheil/algorithm-armory/tree/master/0357-count-numbers-with-unique-digits) |
 | [0368-largest-divisible-subset](https://github.com/Siamheil/algorithm-armory/tree/master/0368-largest-divisible-subset) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Siamheil/algorithm-armory/tree/master/0718-maximum-length-of-repeated-subarray) |
@@ -552,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## DP on Trees
 |  |
 | ------- |
+| [0337-house-robber-iii](https://github.com/Siamheil/algorithm-armory/tree/master/0337-house-robber-iii) |
 | [0687-longest-univalue-path](https://github.com/Siamheil/algorithm-armory/tree/master/0687-longest-univalue-path) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Union-Find
