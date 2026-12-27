@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3649-number-of-perfect-pairs](https://github.com/Siamheil/algorithm-armory/tree/master/3649-number-of-perfect-pairs) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Siamheil/algorithm-armory/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Siamheil/algorithm-armory/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3840-house-robber-v](https://github.com/Siamheil/algorithm-armory/tree/master/3840-house-robber-v) |
 ## String
 |  |
 | ------- |
@@ -421,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Siamheil/algorithm-armory/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2310-sum-of-numbers-with-units-digit-k](https://github.com/Siamheil/algorithm-armory/tree/master/2310-sum-of-numbers-with-units-digit-k) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/Siamheil/algorithm-armory/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
+| [3840-house-robber-v](https://github.com/Siamheil/algorithm-armory/tree/master/3840-house-robber-v) |
 ## Enumeration
 |  |
 | ------- |
