@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0652-find-duplicate-subtrees](https://github.com/Siamheil/algorithm-armory/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0662-maximum-width-of-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/Siamheil/algorithm-armory/tree/master/0687-longest-univalue-path) |
+| [0841-keys-and-rooms](https://github.com/Siamheil/algorithm-armory/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/Siamheil/algorithm-armory/tree/master/0872-leaf-similar-trees) |
 | [0897-increasing-order-search-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0897-increasing-order-search-tree) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Siamheil/algorithm-armory/tree/master/0951-flip-equivalent-binary-trees) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Siamheil/algorithm-armory/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0226-invert-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0662-maximum-width-of-binary-tree) |
+| [0841-keys-and-rooms](https://github.com/Siamheil/algorithm-armory/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0965-univalued-binary-tree) |
 | [1306-jump-game-iii](https://github.com/Siamheil/algorithm-armory/tree/master/1306-jump-game-iii) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Siamheil/algorithm-armory/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
@@ -591,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/Siamheil/algorithm-armory/tree/master/0841-keys-and-rooms) |
 | [1361-validate-binary-tree-nodes](https://github.com/Siamheil/algorithm-armory/tree/master/1361-validate-binary-tree-nodes) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Siamheil/algorithm-armory/tree/master/1971-find-if-path-exists-in-graph) |
 ## Rolling Hash
