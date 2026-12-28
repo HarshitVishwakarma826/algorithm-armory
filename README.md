@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/Siamheil/algorithm-armory/tree/master/0031-next-permutation) |
+| [0045-jump-game-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0045-jump-game-ii) |
 | [0054-spiral-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Siamheil/algorithm-armory/tree/master/0055-jump-game) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Siamheil/algorithm-armory/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Siamheil/algorithm-armory/tree/master/0055-jump-game) |
 | [0316-remove-duplicate-letters](https://github.com/Siamheil/algorithm-armory/tree/master/0316-remove-duplicate-letters) |
 | [0334-increasing-triplet-subsequence](https://github.com/Siamheil/algorithm-armory/tree/master/0334-increasing-triplet-subsequence) |
@@ -418,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Siamheil/algorithm-armory/tree/master/0055-jump-game) |
 | [0095-unique-binary-search-trees-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0095-unique-binary-search-trees-ii) |
 | [0213-house-robber-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0213-house-robber-ii) |
