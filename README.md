@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Siamheil/algorithm-armory/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/Siamheil/algorithm-armory/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1598-crawler-log-folder](https://github.com/Siamheil/algorithm-armory/tree/master/1598-crawler-log-folder) |
+| [1759-count-number-of-homogenous-substrings](https://github.com/Siamheil/algorithm-armory/tree/master/1759-count-number-of-homogenous-substrings) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/Siamheil/algorithm-armory/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Siamheil/algorithm-armory/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Siamheil/algorithm-armory/tree/master/1844-replace-all-digits-with-characters) |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0738-monotone-increasing-digits](https://github.com/Siamheil/algorithm-armory/tree/master/0738-monotone-increasing-digits) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/Siamheil/algorithm-armory/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Siamheil/algorithm-armory/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [1759-count-number-of-homogenous-substrings](https://github.com/Siamheil/algorithm-armory/tree/master/1759-count-number-of-homogenous-substrings) |
 | [2310-sum-of-numbers-with-units-digit-k](https://github.com/Siamheil/algorithm-armory/tree/master/2310-sum-of-numbers-with-units-digit-k) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/Siamheil/algorithm-armory/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Siamheil/algorithm-armory/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
