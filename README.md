@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Siamheil/algorithm-armory/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/Siamheil/algorithm-armory/tree/master/0622-design-circular-queue) |
 | [0692-top-k-frequent-words](https://github.com/Siamheil/algorithm-armory/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/Siamheil/algorithm-armory/tree/master/0695-max-area-of-island) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Siamheil/algorithm-armory/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0735-asteroid-collision](https://github.com/Siamheil/algorithm-armory/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Siamheil/algorithm-armory/tree/master/0739-daily-temperatures) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0054-spiral-matrix) |
+| [0695-max-area-of-island](https://github.com/Siamheil/algorithm-armory/tree/master/0695-max-area-of-island) |
 | [0861-score-after-flipping-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0861-score-after-flipping-matrix) |
 | [0885-spiral-matrix-iii](https://github.com/Siamheil/algorithm-armory/tree/master/0885-spiral-matrix-iii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Siamheil/algorithm-armory/tree/master/1992-find-all-groups-of-farmland) |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0652-find-duplicate-subtrees](https://github.com/Siamheil/algorithm-armory/tree/master/0652-find-duplicate-subtrees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0662-maximum-width-of-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/Siamheil/algorithm-armory/tree/master/0687-longest-univalue-path) |
+| [0695-max-area-of-island](https://github.com/Siamheil/algorithm-armory/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/Siamheil/algorithm-armory/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/Siamheil/algorithm-armory/tree/master/0872-leaf-similar-trees) |
 | [0897-increasing-order-search-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0897-increasing-order-search-tree) |
@@ -296,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Siamheil/algorithm-armory/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0662-maximum-width-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Siamheil/algorithm-armory/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/Siamheil/algorithm-armory/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0965-univalued-binary-tree) |
 | [1306-jump-game-iii](https://github.com/Siamheil/algorithm-armory/tree/master/1306-jump-game-iii) |
@@ -599,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Siamheil/algorithm-armory/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/Siamheil/algorithm-armory/tree/master/0695-max-area-of-island) |
 | [1361-validate-binary-tree-nodes](https://github.com/Siamheil/algorithm-armory/tree/master/1361-validate-binary-tree-nodes) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Siamheil/algorithm-armory/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
