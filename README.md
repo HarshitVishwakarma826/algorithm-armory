@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Siamheil/algorithm-armory/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Siamheil/algorithm-armory/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Siamheil/algorithm-armory/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0200-number-of-islands](https://github.com/Siamheil/algorithm-armory/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Siamheil/algorithm-armory/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Siamheil/algorithm-armory/tree/master/0215-kth-largest-element-in-an-array) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0054-spiral-matrix) |
+| [0200-number-of-islands](https://github.com/Siamheil/algorithm-armory/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Siamheil/algorithm-armory/tree/master/0695-max-area-of-island) |
 | [0861-score-after-flipping-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0861-score-after-flipping-matrix) |
 | [0885-spiral-matrix-iii](https://github.com/Siamheil/algorithm-armory/tree/master/0885-spiral-matrix-iii) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Siamheil/algorithm-armory/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Siamheil/algorithm-armory/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0200-number-of-islands](https://github.com/Siamheil/algorithm-armory/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Siamheil/algorithm-armory/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -297,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Siamheil/algorithm-armory/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Siamheil/algorithm-armory/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/Siamheil/algorithm-armory/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Siamheil/algorithm-armory/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Siamheil/algorithm-armory/tree/master/0547-number-of-provinces) |
@@ -605,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Siamheil/algorithm-armory/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Siamheil/algorithm-armory/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Siamheil/algorithm-armory/tree/master/0695-max-area-of-island) |
 | [1361-validate-binary-tree-nodes](https://github.com/Siamheil/algorithm-armory/tree/master/1361-validate-binary-tree-nodes) |
