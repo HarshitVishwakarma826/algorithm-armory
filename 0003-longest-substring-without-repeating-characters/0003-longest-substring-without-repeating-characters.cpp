@@ -1,17 +1,18 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        int first=0,second=0,len=0;
+        int n=s.size();
+        int ans=0,l=0,r=0;
         vector<bool>count(256,0);
-        while(second<s.size()){
-            while(count[s[second]]){
-                count[s[first]]=0;
-                first++;
+        while(r<n){
+            while(count[s[r]]==true){
+                count[s[l]]=false;
+                l++;
             }
-            count[s[second]]=1;
-            len=max(len,second-first+1);
-            second++;
+            count[s[r]]=true;
+            ans=max(ans,r-l+1);
+            r++;
         }
-        return len;
+        return ans;
     }
 };
