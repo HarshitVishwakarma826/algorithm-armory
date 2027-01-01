@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2531-make-number-of-distinct-characters-equal](https://github.com/Siamheil/algorithm-armory/tree/master/2531-make-number-of-distinct-characters-equal) |
 | [2788-split-strings-by-separator](https://github.com/Siamheil/algorithm-armory/tree/master/2788-split-strings-by-separator) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Siamheil/algorithm-armory/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3713-longest-balanced-substring-i](https://github.com/Siamheil/algorithm-armory/tree/master/3713-longest-balanced-substring-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Siamheil/algorithm-armory/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Siamheil/algorithm-armory/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2531-make-number-of-distinct-characters-equal](https://github.com/Siamheil/algorithm-armory/tree/master/2531-make-number-of-distinct-characters-equal) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Siamheil/algorithm-armory/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Siamheil/algorithm-armory/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3713-longest-balanced-substring-i](https://github.com/Siamheil/algorithm-armory/tree/master/3713-longest-balanced-substring-i) |
 ## Counting
 |  |
 | ------- |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/Siamheil/algorithm-armory/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Siamheil/algorithm-armory/tree/master/2206-divide-array-into-equal-pairs) |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/Siamheil/algorithm-armory/tree/master/2531-make-number-of-distinct-characters-equal) |
+| [3713-longest-balanced-substring-i](https://github.com/Siamheil/algorithm-armory/tree/master/3713-longest-balanced-substring-i) |
 ## Matrix
 |  |
 | ------- |
@@ -484,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Siamheil/algorithm-armory/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2310-sum-of-numbers-with-units-digit-k](https://github.com/Siamheil/algorithm-armory/tree/master/2310-sum-of-numbers-with-units-digit-k) |
 | [2761-prime-pairs-with-target-sum](https://github.com/Siamheil/algorithm-armory/tree/master/2761-prime-pairs-with-target-sum) |
+| [3713-longest-balanced-substring-i](https://github.com/Siamheil/algorithm-armory/tree/master/3713-longest-balanced-substring-i) |
 ## Trie
 |  |
 | ------- |
