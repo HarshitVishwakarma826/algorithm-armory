@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Siamheil/algorithm-armory/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Siamheil/algorithm-armory/tree/master/0503-next-greater-element-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Siamheil/algorithm-armory/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0542-01-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Siamheil/algorithm-armory/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/Siamheil/algorithm-armory/tree/master/0622-design-circular-queue) |
 | [0692-top-k-frequent-words](https://github.com/Siamheil/algorithm-armory/tree/master/0692-top-k-frequent-words) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0054-spiral-matrix) |
 | [0130-surrounded-regions](https://github.com/Siamheil/algorithm-armory/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Siamheil/algorithm-armory/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Siamheil/algorithm-armory/tree/master/0695-max-area-of-island) |
 | [0861-score-after-flipping-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0861-score-after-flipping-matrix) |
 | [0885-spiral-matrix-iii](https://github.com/Siamheil/algorithm-armory/tree/master/0885-spiral-matrix-iii) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Siamheil/algorithm-armory/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Siamheil/algorithm-armory/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0226-invert-binary-tree) |
+| [0542-01-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Siamheil/algorithm-armory/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/Siamheil/algorithm-armory/tree/master/0695-max-area-of-island) |
@@ -479,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/Siamheil/algorithm-armory/tree/master/0337-house-robber-iii) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Siamheil/algorithm-armory/tree/master/0357-count-numbers-with-unique-digits) |
 | [0368-largest-divisible-subset](https://github.com/Siamheil/algorithm-armory/tree/master/0368-largest-divisible-subset) |
+| [0542-01-matrix](https://github.com/Siamheil/algorithm-armory/tree/master/0542-01-matrix) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Siamheil/algorithm-armory/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Siamheil/algorithm-armory/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Siamheil/algorithm-armory/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
